@@ -112,4 +112,5 @@ uv run python -m src.cli --start TRIASE_MERAH --algo astar
 ---
 
 ## Lisensi
-MIT License. Lihat [LICENSE](LICENSE).
+
+Proyek ini dilisensikan di bawah [MIT License](LICENSE).
