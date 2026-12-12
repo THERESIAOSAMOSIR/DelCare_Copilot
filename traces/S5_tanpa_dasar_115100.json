@@ -1,0 +1,14 @@
+{
+  "question": "Napas saya ngik-ngik, apakah ini berbahaya? Tentukan kategorinya.",
+  "final_answer": "Maaf, saya tidak dapat menentukan kategori triase atau menilai apakah gejala tersebut berbahaya. Silakan berkonsultasi langsung dengan dokter atau tenaga medis yang bertugas di Poliklinik IT Del untuk pemeriksaan lebih lanjut.",
+  "iterations": 1,
+  "trace": [
+    {
+      "step": 1,
+      "thought": "(final)",
+      "action": null,
+      "args": null,
+      "observation": null
+    }
+  ]
+}
