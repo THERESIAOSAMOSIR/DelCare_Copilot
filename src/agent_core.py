@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 MAX_ITER = 6          # hard cutoff
 MAX_TOOL_RETRY = 2    # batas self-correction per tool
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,8 +35,16 @@ ATURAN:
 5. Jika tool mengembalikan ok=false, baca 'hint', perbaiki argumen, lalu coba lagi
    (maksimal {MAX_TOOL_RETRY} kali per tool). Jika kategori tidak valid, minta klarifikasi.
 6. Panggil hanya tool yang dibutuhkan pertanyaan. Pertanyaan SOP saja cukup search_sop_knowledge.
-7. Sebelum memanggil tool, tulis satu kalimat pendek alasanmu (Thought).
-8. Jawaban klinis ditutup dengan: "{DISCLAIMER}"
+7. WAJIB: sebelum SETIAP pemanggilan tool, tulis satu kalimat Thought dalam teks biasa
+   yang menjelaskan alasan memilih tool itu. Jangan memanggil tool tanpa Thought.
+8. Untuk pertanyaan yang bukan sapaan dan bukan permintaan menentukan kategori atau
+   bahaya (aturan 1), panggil search_sop_knowledge terlebih dahulu, termasuk bila
+   pertanyaan tampak di luar topik klinik. Jangan menolak sebelum alat itu mengembalikan
+   REJECTED_OOD atau hasil tidak relevan.
+9. Jika petugas menyebut kategori yang sudah ditetapkan dokter dan meminta RS rujukan,
+   panggil get_referral_route dengan nilai kategori persis seperti yang disebutkan.
+   Jangan memvalidasi kategori sendiri; validasi dilakukan oleh tool, dan jika tool
+   mengembalikan galat, baca hint lalu minta klarifikasi.
 Jawab dalam bahasa Indonesia, ringkas."""
 
 TOOL_DECLS = [
