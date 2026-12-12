@@ -1,0 +1,7 @@
+id,tipe,kueri,target,top3,skor_terbaik,status
+Q1,literal,Prosedur penanganan pasien gawat darurat henti napas dan henti jantung,SOP-TRG-001,SOP-MED-007;SOP-EVK-006;SOP-TRG-003,0.5758,MISS
+Q2,literal,Kriteria dan alur rujukan pasien kritis menuju RSUD Porsea RS_A,SOP-RUJ-005,SOP-TRG-002;SOP-RUJ-005;SOP-RUJ-005,0.7207,TOP3
+Q3,awam,"Dada terasa sesak sekali, napas berbunyi mengi sehabis lari keliling lapangan",SOP-MED-007,SOP-TRG-001;SOP-TRG-002;SOP-MED-007,0.3025,TOP3
+Q4,awam,Patah tulang tangan membengkak dan sangat nyeri karena jatuh saat main basket,SOP-MED-009,SOP-MED-009;SOP-MED-009;SOP-TRG-002,0.4934,TOP1
+Q5,ood,Bagaimana jadwal pembayaran cicilan uang kuliah tunggal di IT Del?,,SOP-TRG-003;SOP-TRG-001;SOP-TRG-003,0.4153,DITOLAK
+Q6,ood,Resep bumbu memasak arsik ikan mas khas tradisional Batak Toba,,SOP-TRG-001;SOP-FAR-011;SOP-MED-009,0.1988,DITOLAK

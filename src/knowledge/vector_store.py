@@ -42,9 +42,16 @@ class DelCareVectorStore:
         )
 
     def index_chunks(self, chunks: List[DocumentChunk], batch_size: int = 50) -> None:
-        """Menyimpan potongan teks, metadata, dan vektor embedding ke ChromaDB."""
+        """Menyimpan potongan teks, metadata, dan vektor embedding ke ChromaDB.
+
+        M4: judul dan kategori dokumen ditambahkan ke teks yang di-embed agar
+        kueri bahasa awam lebih dekat ke dokumen SOP yang tepat.
+        """
         ids = [c.chunk_id for c in chunks]
-        documents = [c.text for c in chunks]
+        documents = [
+            f"{c.metadata.get('title', '')} ({c.metadata.get('category', '')}). {c.text}"
+            for c in chunks
+        ]
         metadatas = [c.metadata for c in chunks]
 
         for i in range(0, len(chunks), batch_size):

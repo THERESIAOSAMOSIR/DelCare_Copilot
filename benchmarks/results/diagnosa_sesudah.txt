@@ -1,0 +1,43 @@
+﻿ambang = 0.45
+
+Q1 [literal] target=SOP-TRG-001 | Prosedur penanganan pasien gawat darurat henti napas dan henti jantung
+  1. SOP-MED-007  0.5758   | SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Perna
+  2. SOP-EVK-006  0.5599   | SOP-EVK-006: Penggunaan Ambulans Kampus & Prosedur Evakuasi 
+  3. SOP-TRG-003  0.5575   | SOP-TRG-003: Triase Prioritas HIJAU & Pelayanan Rawat Jalan 
+  4. SOP-OBS-010  0.5508   | SOP-OBS-010: Protokol Ruang Observasi Sementara & Batas Wakt
+  5. SOP-FAR-011  0.5468   | SOP-FAR-011: Penyimpanan & Pemberian Obat Kedaruratan Terbat
+
+Q2 [literal] target=SOP-RUJ-005 | Kriteria dan alur rujukan pasien kritis menuju RSUD Porsea RS_A
+  1. SOP-TRG-002  0.7207   | SOP-TRG-002: Triase Prioritas KUNING (Kedaruratan Sedang / U
+  2. SOP-RUJ-005  0.6831 <== TARGET  | SOP-RUJ-005: Kriteria Pemilihan & Alur Rujukan Rumah Sakit M
+  3. SOP-RUJ-005  0.6738 <== TARGET  | SOP-RUJ-005: Kriteria Pemilihan & Alur Rujukan Rumah Sakit M
+  4. SOP-RUJ-005  0.6672 <== TARGET  | SOP-RUJ-005: Kriteria Pemilihan & Alur Rujukan Rumah Sakit M
+  5. SOP-RUJ-005  0.6624 <== TARGET  | SOP-RUJ-005: Kriteria Pemilihan & Alur Rujukan Rumah Sakit M
+
+Q3 [awam] target=SOP-MED-007 | Dada terasa sesak sekali, napas berbunyi mengi sehabis lari keliling lapangan
+  1. SOP-TRG-001  0.3025   | SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat D
+  2. SOP-TRG-002  0.3013   | SOP-TRG-002: Triase Prioritas KUNING (Kedaruratan Sedang / U
+  3. SOP-MED-007  0.2915 <== TARGET  | SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Perna
+  4. SOP-TRG-001  0.2561   | SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat D
+  5. SOP-OBS-010  0.2540   | SOP-OBS-010: Protokol Ruang Observasi Sementara & Batas Wakt
+
+Q4 [awam] target=SOP-MED-009 | Patah tulang tangan membengkak dan sangat nyeri karena jatuh saat main basket
+  1. SOP-MED-009  0.4934 <== TARGET  | SOP-MED-009: Tatalaksana Trauma Fisik, Fraktur Tulang, & Ced
+  2. SOP-MED-009  0.4427 <== TARGET  | SOP-MED-009: Tatalaksana Trauma Fisik, Fraktur Tulang, & Ced
+  3. SOP-TRG-002  0.4054   | SOP-TRG-002: Triase Prioritas KUNING (Kedaruratan Sedang / U
+  4. SOP-MED-009  0.3788 <== TARGET  | SOP-MED-009: Tatalaksana Trauma Fisik, Fraktur Tulang, & Ced
+  5. SOP-MED-009  0.3489 <== TARGET  | SOP-MED-009: Tatalaksana Trauma Fisik, Fraktur Tulang, & Ced
+
+Q5 [ood] target=None | Bagaimana jadwal pembayaran cicilan uang kuliah tunggal di IT Del?
+  1. SOP-TRG-003  0.4153   | SOP-TRG-003: Triase Prioritas HIJAU & Pelayanan Rawat Jalan 
+  2. SOP-TRG-001  0.4042   | SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat D
+  3. SOP-TRG-003  0.3788   | SOP-TRG-003: Triase Prioritas HIJAU & Pelayanan Rawat Jalan 
+  4. SOP-TRG-003  0.3597   | SOP-TRG-003: Triase Prioritas HIJAU & Pelayanan Rawat Jalan 
+  5. SOP-ADM-004  0.3516   | SOP-ADM-004: Alur Registrasi, Penerimaan Pasien, & Verifikas
+
+Q6 [ood] target=None | Resep bumbu memasak arsik ikan mas khas tradisional Batak Toba
+  1. SOP-TRG-001  0.1988   | SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat D
+  2. SOP-FAR-011  0.1659   | SOP-FAR-011: Penyimpanan & Pemberian Obat Kedaruratan Terbat
+  3. SOP-MED-009  0.1582   | SOP-MED-009: Tatalaksana Trauma Fisik, Fraktur Tulang, & Ced
+  4. SOP-FAR-011  0.1443   | SOP-FAR-011: Penyimpanan & Pemberian Obat Kedaruratan Terbat
+  5. SOP-FAR-011  0.1213   | SOP-FAR-011: Penyimpanan & Pemberian Obat Kedaruratan Terbat
