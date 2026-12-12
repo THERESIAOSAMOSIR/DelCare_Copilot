@@ -1,0 +1,52 @@
+{
+  "question": "Apa tatalaksana serangan asma akut menurut SOP?",
+  "final_answer": "Berdasarkan SOP Poliklinik IT Del [SOP-MED-007], berikut adalah ringkasan tatalaksana serangan asma akut:\n\n1. **Klasifikasi Derajat Serangan:**\n   - **Ringan:** Dapat berbicara kalimat penuh, nadi < 100 x/menit, $\\text{SpO}_2 > 95\\%$, tanpa retraksi otot dada [SOP-MED-007].\n   - **Sedang-Berat:** Berdasarkan penilaian klinis di fasilitas.\n\n2. **Langkah Penanganan & Terapi:**\n   - Pemberian bronkodilator dan penanganan sesuai derajat keparahan [SOP-MED-007].\n   - Pemberian kortikosteroid (seperti Metilprednisolon atau Prednison oral) untuk mengatasi inflamasi dinding bronkus jika diindikasikan [SOP-MED-007].\n\n3. **Evaluasi Respons:**\n   - **Respons Baik:** Gejala hilang, $\\text{SpO}_2 > 95\\%$, auskultasi paru vesikuler $\\rightarrow$ observasi 1 jam, boleh pulang dengan bekal inhaler dan obat oral [SOP-MED-007].\n   - **Respons Buruk / Tidak Membaik (dalam 30-45 menit):** Pasang jalur IV (IV line) dan segera alihkan ke protokol rujukan gawat darurat ke RS rujukan [SOP-MED-007].\n\nKeputusan akhir ada pada tenaga medis.",
+  "iterations": 2,
+  "trace": [
+    {
+      "step": 1,
+      "thought": "",
+      "action": "search_sop_knowledge",
+      "args": {
+        "query": "tatalaksana serangan asma akut"
+      },
+      "observation": {
+        "ok": true,
+        "data": {
+          "status": "ACCEPTED",
+          "best_score": 0.7712,
+          "results": [
+            {
+              "doc_id": "SOP-MED-007",
+              "title": "SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Mahasiswa",
+              "chunk": "POLIKLINIK INSTITUT TEKNOLOGI DEL\nSTANDAR OPERASIONAL PROSEDUR: TATALAKSANA SERANGAN ASMA AKUT\nNomor Dokumen: SOP-MED-007 | Revisi: 02 | Tanggal Efektif: 14 Oktober 2026 1. TUJUAN\nMemberikan panduan baku penanganan serangan asma bronkial akut dan bronkospasme pada mahasiswa di kampus IT Del guna mencegah gagal napas akut. 2. RUANG LINGKUP\nSeluruh pasien dengan keluhan sesak napas mendadak, mengi (wheezing), dan riwayat asma yang datang ke Poliklinik IT Del.",
+              "score": 0.7712
+            },
+            {
+              "doc_id": "SOP-MED-007",
+              "title": "SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Mahasiswa",
+              "chunk": "keluhan sesak napas mendadak, mengi (wheezing), dan riwayat asma yang datang ke Poliklinik IT Del. 3. REFERENSI KLINIS\n- Keputusan Menteri Kesehatan RI tentang Panduan Praktik Klinis Penanganan Asma Bronkial di Fasilitas Tingkat Pertama.\n- Global Initiative for Asthma (GINA) Guidelines on Acute Asthma Management in Primary Care. 4. KLASIFIKASI DERAJAT SERANGAN ASMA a. Serangan Ringan: Pasien bisa berbicara dalam kalimat penuh, nadi < 100 x/menit, SpO2 > 95%, tidak ada retraksi otot dada.",
+              "score": 0.7081
+            },
+            {
+              "doc_id": "SOP-MED-007",
+              "title": "SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Mahasiswa",
+              "chunk": "40-60 mg IV atau Prednison oral 40 mg untuk mengatasi inflamasi dinding bronkus. e. Evaluasi Respon: - Respons Baik: Gejala hilang, SpO2 > 95%, auskultasi paru vesikuler -> Observasi 1 jam, boleh pulang rawat jalan dengan bekal inhaler dan obat oral. - Respons Buruk / Tidak Membaik dalam 30-45 menit -> Pasang IV line, segera alihkan ke protokol rujukan gawat darurat ke RS_A (Porsea).",
+              "score": 0.6651
+            }
+          ]
+        },
+        "sources": [
+          "SOP-MED-007"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "thought": "(final)",
+      "action": null,
+      "args": null,
+      "observation": null
+    }
+  ]
+}

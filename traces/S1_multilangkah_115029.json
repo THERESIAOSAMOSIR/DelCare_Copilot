@@ -1,0 +1,103 @@
+{
+  "question": "Pasien henti napas, dokter jaga sudah menetapkan kategori MERAH. Apa SOP-nya, rujuk ke mana, dan siapa dokter jaga Senin pagi?",
+  "final_answer": "Berdasarkan SOP Poliklinik IT Del, tatalaksana awal untuk kondisi gawat darurat (prioritas MERAH / Resusitasi) meliputi:\n* Segera lakukan resusitasi kritis tanpa melalui antrean pendaftaran administratif [SOP-TRG-001].\n* Buka jalan napas dengan *head-tilt chin-lift* atau *jaw-thrust* jika dicurigai ada trauma leher [SOP-TRG-001].\n* Pasang oksigen konsentrasi tinggi via *Non-Rebreathing Mask* (NRM) 10–15 L/menit [SOP-TRG-001].\n* Pasang akses intravena (IV line) ukuran 18G/20G dengan infus cairan kristaloid (NaCl 0.9% atau Ringer Laktat) secara cepat/grojok jika terindikasi [SOP-TRG-001].\n\n**Rute Rujukan:**\nKarena kategori sudah ditetapkan oleh tenaga medis sebagai **MERAH**, rujukan optimal yang disarankan adalah ke **RS_A** [SELESAI_RUJUK_A].\n\n**Dokter Jaga:**\nDokter yang bertugas pada hari **Senin** shift **Pagi** adalah **D1** (didampingi perawat N2 dan N6).\n\nKeputusan akhir ada pada tenaga medis.",
+  "iterations": 4,
+  "trace": [
+    {
+      "step": 1,
+      "thought": "",
+      "action": "search_sop_knowledge",
+      "args": {
+        "query": "henti napas"
+      },
+      "observation": {
+        "ok": true,
+        "data": {
+          "status": "ACCEPTED",
+          "best_score": 0.4577,
+          "results": [
+            {
+              "doc_id": "SOP-MED-007",
+              "title": "SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Mahasiswa",
+              "chunk": "SpO2 < 90%, silent chest (tidak terdengar suara napas), bradikardia atau penurunan kesadaran. 5. LANGKAH-LANGKAH TATALAKSANA KLINIS a. Posisi: Posisikan pasien duduk tegak atau setengah duduk nyaman (fowler/semi-fowler). b. Oksigenasi: Berikan kanul nasal 2-4 L/menit atau sungkup muka untuk menjaga SpO2 >= 94%. c. Terapi Nebulisasi: - Berikan inhalasi Short-Acting Beta-2 Agonist (Salbutamol 2.5 mg) via nebulizer elektrik kompresor selama 10-15 menit.",
+              "score": 0.4577
+            },
+            {
+              "doc_id": "SOP-TRG-001",
+              "title": "SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat Darurat / Resusitasi)",
+              "chunk": "Resusitasi Kritis tanpa melalui antrean pendaftaran administratif. b. Intervensi Segera (0-5 Menit): - Buka jalan napas dengan head-tilt chin-lift atau jaw-thrust jika dicurigai trauma leher. - Pasang Oksigen konsentrasi tinggi via Non-Rebreathing Mask (NRM) 10-15 L/menit. - Pasang akses intravena (IV line) ukuran 18G/20G dengan infus cairan kristaloid (NaCl 0.9% atau Ringer Laktat) grojok/cepat jika terindikasi syok hipovolemik.",
+              "score": 0.45
+            },
+            {
+              "doc_id": "SOP-MED-007",
+              "title": "SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Mahasiswa",
+              "chunk": "POLIKLINIK INSTITUT TEKNOLOGI DEL\nSTANDAR OPERASIONAL PROSEDUR: TATALAKSANA SERANGAN ASMA AKUT\nNomor Dokumen: SOP-MED-007 | Revisi: 02 | Tanggal Efektif: 14 Oktober 2026 1. TUJUAN\nMemberikan panduan baku penanganan serangan asma bronkial akut dan bronkospasme pada mahasiswa di kampus IT Del guna mencegah gagal napas akut. 2. RUANG LINGKUP\nSeluruh pasien dengan keluhan sesak napas mendadak, mengi (wheezing), dan riwayat asma yang datang ke Poliklinik IT Del.",
+              "score": 0.4067
+            }
+          ]
+        },
+        "sources": [
+          "SOP-MED-007",
+          "SOP-TRG-001"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "thought": "",
+      "action": "get_referral_route",
+      "args": {
+        "confirmed_by_medical_staff": true,
+        "triage_category": "MERAH"
+      },
+      "observation": {
+        "ok": true,
+        "data": {
+          "category": "MERAH",
+          "hospital": "RS_A",
+          "outcome": "SELESAI_RUJUK_A",
+          "path": [
+            "KEPUTUSAN_RUJUK_MERAH",
+            "RUJUK_RS_A_MERAH",
+            "SELESAI_RUJUK_A"
+          ],
+          "actions": [
+            "pilih_rujukan_darurat_RS_A",
+            "serah_terima_gawat_darurat_RS_A"
+          ],
+          "total_cost": 10.0
+        },
+        "sources": []
+      }
+    },
+    {
+      "step": 3,
+      "thought": "",
+      "action": "get_staff_on_duty",
+      "args": {
+        "day": "Senin",
+        "shift": "Pagi"
+      },
+      "observation": {
+        "ok": true,
+        "data": {
+          "day": "Senin",
+          "shift": "Pagi",
+          "doctor": "D1",
+          "nurses": [
+            "N2",
+            "N6"
+          ]
+        },
+        "sources": []
+      }
+    },
+    {
+      "step": 4,
+      "thought": "(final)",
+      "action": null,
+      "args": null,
+      "observation": null
+    }
+  ]
+}
