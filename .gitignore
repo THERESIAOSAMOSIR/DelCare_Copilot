@@ -6,7 +6,14 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
-.venv
+# Virtual environments (.venv, .venv-1, dst.)
+.venv*/
 
 .env
+
+# Cache alat
+.pytest_cache/
+.ruff_cache/
+
+# Log observabilitas M5 (berisi hash sesi; tidak untuk repositori)
+logs/
