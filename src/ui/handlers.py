@@ -199,3 +199,22 @@ async def handle_turn(message: str, chat: list[dict] | None, session: SessionSta
 def reset_outputs(session: SessionState, health: dict | None) -> dict:
     session.reset()
     return _update([], session, None, [], [], health, None)
+
+
+def restore_outputs(chat: list[dict], session: SessionState, health: dict | None,
+                    citations: list[dict] | None = None,
+                    unverified: list[str] | None = None,
+                    timings: dict | None = None,
+                    n_tools: int = 0) -> dict:
+    """Bangun ulang tampilan UI saat pengguna memilih sesi lama dari sidebar riwayat."""
+    views = _views(session, None)
+    return {
+        "chat": list(chat),
+        "trace_html": render.render_trace(views),
+        "sources_html": render.render_sources(citations or [], unverified or []),
+        "status_html": render.render_tool_status(health, session.tool_stats, None),
+        "metrics_html": render.render_metrics(timings, n_tools),
+        "n_trace": n_tools,
+        "n_sources": len(citations or []),
+        "busy": False,
+    }

@@ -11,10 +11,10 @@ from html import escape
 from src.session import STOP_ERROR
 
 TOOL_META = {
-    "search_sop_knowledge": ("Cari SOP (RAG)"),
-    "get_referral_route": ("Rute rujukan (A*)"),
-    "get_staff_on_duty": ("Jadwal jaga (CSP)"),
-    "check_hospital_availability": ("Kapasitas RS"),
+    "search_sop_knowledge": ("🔎", "Cari SOP (RAG)"),
+    "get_referral_route": ("🚑", "Rute rujukan (A*)"),
+    "get_staff_on_duty": ("👩‍⚕️", "Jadwal jaga (CSP)"),
+    "check_hospital_availability": ("🏥", "Kapasitas RS"),
 }
 ALL_TOOLS = tuple(TOOL_META)
 STATE_LABEL = {"ok": "OK", "error": "GAGAL", "running": "BERJALAN", "idle": "SIAGA",
@@ -26,11 +26,9 @@ MAX_CHUNK = 420
 def _e(x) -> str:
     return escape(str(x if x is not None else ""), quote=True)
 
-
 def tool_label(name: str) -> str:
-    icon, label = TOOL_META.get(name, (name or "alat"))
+    icon, label = TOOL_META.get(name, ("🔧", name or "alat"))
     return f"{icon} {label}"
-
 
 def fmt_ms(ms) -> str:
     if ms is None:
@@ -227,7 +225,7 @@ def render_metrics(timings: dict | None, n_tools: int = 0) -> str:
 
 
 def render_header(mode_label: str) -> str:
-    return (f'<div class="dc-hero"><div class="dc-logo">🩺</div><div><h1>DelCare Copilot</h1>'
+    return (f'<div class="dc-hero"><div class="dc-logo">🩺</div><div><h1>DelCare</h1>'
             f'<p>Asisten SOP dan logistik rujukan Poliklinik IT Del · Agen ReAct + RAG + MCP</p>'
             f'</div><div class="dc-mode">{_e(mode_label)}</div></div>'
             f'<div class="dc-banner">⚕ Copilot ini <b>tidak</b> mendiagnosis, tidak menentukan '
@@ -239,7 +237,7 @@ def render_header(mode_label: str) -> str:
 def render_brand() -> str:
     """Bilah atas minimalis: hanya nama aplikasi."""
     return ('<div class="dc-brand"><span class="dc-brand-mark">🩺</span>'
-            '<span class="dc-brand-name">DelCare Copilot</span></div>')
+            '<span class="dc-brand-name">DelCare</span></div>')
 
 
 def render_hello() -> str:
