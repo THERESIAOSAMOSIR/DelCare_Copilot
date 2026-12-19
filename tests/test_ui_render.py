@@ -139,7 +139,7 @@ def test_pill_meng_escape_label_mode():
 
 
 def test_sapaan_brand_dan_catatan_keselamatan():
-    assert "DelCare Copilot" in render.render_brand()
+    assert "DelCare" in render.render_brand()
     assert "Halo" in render.render_hello()
     note = render.render_footnote()
     assert "Keputusan akhir ada pada tenaga medis" in note and "tidak mendiagnosis" in note

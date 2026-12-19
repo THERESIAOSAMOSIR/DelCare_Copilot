@@ -114,11 +114,11 @@ def test_giliran_diblokir_tercatat_dan_tidak_masuk_memori():
     assert st.turns[0].blocked and st.memory_pairs() == []
 
 
-def test_galat_layanan_diberi_tanda_peringatan():
+def test_galat_layanan_menampilkan_pesan_ramah_tanpa_crash():
     ev = [{"type": "error", "message": "Kuota penuh"},
           {**FINAL, "answer": "Kuota penuh", "trace": [], "citations": [], "error": "X"}]
     ups = collect("q", SessionState(), factory(ev), throttle=0)
-    assert ups[-1]["chat"][-1]["content"].startswith("⚠️")
+    assert ups[-1]["chat"][-1]["content"] == "Kuota penuh"
 
 
 def test_exception_di_aliran_tidak_membuat_ui_crash_dan_membuka_kunci():

@@ -186,7 +186,7 @@ async def handle_turn(message: str, chat: list[dict] | None, session: SessionSta
         chat[-1] = bot_msg((final.get("stopped_text") or "").strip()
                            + "\n\n_(dihentikan oleh pengguna)_")
     else:
-        chat[-1] = bot_msg(("" if final.get("error") else "") + answer)
+        chat[-1] = bot_msg(answer)
     session.add_turn(Turn(
         question=final.get("question") or message, answer=answer, trace=final.get("trace", []),
         citations=final.get("citations", []), unverified=final.get("unverified", []),
