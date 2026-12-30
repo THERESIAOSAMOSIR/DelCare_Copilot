@@ -3,7 +3,7 @@ JUDUL: SOP-MED-007: Tatalaksana Serangan Asma Akut & Gangguan Pernapasan Akut Ma
 KATEGORI: Protokol Tindakan Medis
 TARGET AKSI DELCARE: NEBULISASI_OKSIGEN / PEMANTAUAN_RESPIRASI
 REFERENSI TERBUKA: Panduan Praktik Klinis Dokter Fasyankes Primer - Kemenkes RI (KMK HK.01.07/MENKES/1186/2022)
-TAUTAN RESMI: https://peraturan.bpk.go.id/Details/117304/permenkes-no-9-tahun-2014
+TAUTAN RESMI: https://manuver.tireg7.net/wp-content/uploads/2025/01/KEPMENKES-HK-01-07-MENKES-1186-2022-2.pdf
 TAUTAN ALTERNATIF: https://peraturan.bpk.go.id/Details/308445/permenkes-no-16-tahun-2024
 ======================================================================
 
@@ -23,7 +23,7 @@ Seluruh pasien dengan keluhan sesak napas mendadak, mengi (wheezing), dan riwaya
 
 4. KLASIFIKASI DERAJAT SERANGAN ASMA
 a. Serangan Ringan: Pasien bisa berbicara dalam kalimat penuh, nadi < 100 x/menit, SpO2 > 95%, tidak ada retraksi otot dada.
-b. Serangan Sedang (Triase KUNING): Pasien berbicara terputus-putus per frasa/kata, nadi 100-120 x/menit, SpO2 91-95%, tampak retraksi interkostal.
+b. Serangan Sedang (Triase KUNING): Pasien berbicara terputus-putus per frasa/kata, nadi 100-125 x/menit, SpO2 91-95%, tampak retraksi interkostal.
 c. Serangan Berat / Mengancam Jiwa (Triase MERAH): Pasien tidak mampu berbicara, posisi membungkuk (tripod position), sianosis, SpO2 < 90%, silent chest (tidak terdengar suara napas), bradikardia atau penurunan kesadaran.
 
 5. LANGKAH-LANGKAH TATALAKSANA KLINIS

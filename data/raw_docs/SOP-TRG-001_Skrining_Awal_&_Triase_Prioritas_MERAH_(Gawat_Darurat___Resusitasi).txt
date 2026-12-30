@@ -3,7 +3,7 @@ JUDUL: SOP-TRG-001: Skrining Awal & Triase Prioritas MERAH (Gawat Darurat / Resu
 KATEGORI: Triase Kedaruratan Medis
 TARGET AKSI DELCARE: RUJUK_SEGERA / RESUSITASI_CEPAT
 REFERENSI TERBUKA: Permenkes No. 47 Tahun 2018 tentang Pelayanan Kegawatdaruratan & WHO ETAT Guidelines
-TAUTAN RESMI: https://peraturan.bpk.go.id/Details/256656/perwali-kota-sawah-lunto-no-3-tahun-2021
+TAUTAN RESMI: https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-47-tahun-2018
 TAUTAN ALTERNATIF: https://www.afro.who.int/sites/default/files/2017-06/participant_manual.pdf
 ======================================================================
 

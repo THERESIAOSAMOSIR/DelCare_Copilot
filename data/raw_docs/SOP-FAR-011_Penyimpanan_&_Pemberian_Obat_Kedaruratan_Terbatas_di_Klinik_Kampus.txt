@@ -3,7 +3,7 @@ JUDUL: SOP-FAR-011: Penyimpanan & Pemberian Obat Kedaruratan Terbatas di Klinik 
 KATEGORI: Farmasi & Obat Emergensi
 TARGET AKSI DELCARE: DISPENSING_OBAT_DARURAT / VERIFIKASI_DOKTER
 REFERENSI TERBUKA: Standar Pelayanan Kefarmasian di Klinik - Permenkes RI No. 34 Tahun 2021
-TAUTAN RESMI: https://peraturan.bpk.go.id/Details/117304/permenkes-no-9-tahun-2014
+TAUTAN RESMI: https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-34-tahun-2021
 TAUTAN ALTERNATIF: https://peraturan.bpk.go.id/Details/258028/uu-no-17-tahun-2023
 ======================================================================
 
@@ -26,7 +26,7 @@ a. Epinefrin (Adrenalin) ampul 1 mg/ml: Khusus untuk anafilaksis dan henti jantu
 b. Dexamethasone / Diphenhydramine ampul: Alergi akut dan pencegahan bronkospasme.
 c. Salbutamol ampul inhalasi: Terapi asma bronkial.
 d. Lidokain 2% ampul: Anestesi lokal penjahitan luka.
-e. Cairan Kristaloid: Ringer Laktat, NaCl 0.9%, Dextrose 5% dan Dextrose 40%.
+e.  Cairan Kristaloid: Ringer Laktat, NaCl 0.9%, Dextrose 5%, Dextrose 10%, dan Dextrose 40%.
 f. Analgetik Oral dan Antipiretik: Paracetamol tablet 500 mg, Ibuprofen 400 mg.
 
 5. INSPEKSI KELAYAKAN OBAT

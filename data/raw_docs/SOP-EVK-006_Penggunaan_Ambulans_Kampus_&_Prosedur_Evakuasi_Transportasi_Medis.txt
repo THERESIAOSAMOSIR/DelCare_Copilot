@@ -3,8 +3,8 @@ JUDUL: SOP-EVK-006: Penggunaan Ambulans Kampus & Prosedur Evakuasi Transportasi 
 KATEGORI: Transportasi Medis & Evakuasi
 TARGET AKSI DELCARE: MOBILISASI_AMBULANS / TRANSFER_PASIEN
 REFERENSI TERBUKA: Pedoman Penyelenggaraan Pelayanan Ambulans Kemenkes RI & Standar SPGDT
-TAUTAN RESMI: https://peraturan.bpk.go.id/Details/89531/perbup-kab-tanjung-jabung-timur-no-10-tahun-2
-TAUTAN ALTERNATIF: https://peraturan.bpk.go.id/Details/256656/perwali-kota-sawah-lunto-no-3-tahun-2021
+TAUTAN RESMI: https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-47-tahun-2018
+TAUTAN ALTERNATIF: https://sisrute.kemkes.go.id/
 ======================================================================
 
 POLIKLINIK INSTITUT TEKNOLOGI DEL
@@ -34,6 +34,7 @@ b. Kesiapan Pengemudi: Sopir ambulans dinas kampus wajib siaga di pos dalam radi
 a. Perintah Mobilisasi: Hanya dikeluarkan oleh Dokter Jaga yang bertugas.
 b. Perawat Pendamping: Minimal 1 perawat bertugas mendampingi di kabin belakang pasien, melakukan pemantauan tanda vital setiap 5 menit selama di perjalanan, dan mencatat perburukan kondisi.
 c. Komunikasi Radio/Telepon: Pengemudi menyalakan rotator dan sirine saat membawa pasien kategori MERAH, serta mematuhi prioritas rute lalu lintas Sitoluama-Porsea/Balige.
+d. Aktivasi di Luar Jam Kerja Klinik: Pada malam hari atau di luar jam operasional poliklinik (08.00-17.00 WIB), aktivasi ambulans dilakukan melalui petugas keamanan/on-call kampus.
 
 6. INTEGRASI DELCARE COPILOT
 Kesiapan status ambulans dimasukkan sebagai variabel lingkungan pada sistem cerdas DelCare Copilot.
